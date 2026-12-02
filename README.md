@@ -118,3 +118,4 @@ jupyter notebook notebooks/multimodal_fashion_clip_search_pipeline.ipynb
 
 
 <!-- Last Maintenance Audit: 2026-12-02 -->
+<!-- Audit Sync: 09:01:07.701929 #13 -->
